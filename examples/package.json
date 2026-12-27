@@ -1,0 +1,29 @@
+{
+  "name": "examples",
+  "version": "1.0.0",
+  "description": "",
+  "main": "build/index.js",
+  "scripts": {
+    "gen:ts": "openapi-typescript ./pet-store.yaml --output ./src/generated/pet-store.ts",
+    "gen:json": "js-yaml ./pet-store.yaml > ./src/generated/pet-store.json",
+    "build": "tsc",
+    "start": "node build/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Haci Murat Yaman",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "js-yaml": "^5.6.1",
+    "openapi-typescript": "^7.13.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.4.3",
+    "@fastify/env": "^7.0.1",
+    "@fastify/helmet": "^13.2.1",
+    "fastify": "^5.12.10"
+  }
+}
